@@ -66,20 +66,33 @@
 
 Pilot5.ai is a deliberative AI platform that provides a panel of five independent AI models to analyze high‑stakes strategic decisions. The models reason, critique each other, and converge on a defensible recommendation, preserving dissent and citations for transparency. This enables organizations to make informed, defensible choices in complex scenarios.
 
-**Areas:** AI · Decision-Making · Platform · Enterprise · Collaboration
+**Areas:** Artificial Intelligence · Decision-Making · Platform · Enterprise · Collaboration
 
 ## Pilot5.ai on APIs.io
 
 Everything profiled for Pilot5.ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pilot5-ai/](https://apis.io/providers/pilot5-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (3)
 
 - [Pilot5 MCP API](https://apis.io/apis/pilot5-ai/pilot5-mcp-api/) — API for Pilot5 MCP connector allowing integration with various AI models via REST endpoints.
-- [Pilot5.ai API](https://apis.io/apis/pilot5-ai/pilot5-ai-api/) — Pilot5.ai API as documented publicly: 4 operations. Contract generated from the documentation by API Evangelist (2026-11-21); not the provider's own document.
+- [Pilot5.ai Deliberations API](https://apis.io/apis/pilot5-ai/pilot5-ai-deliberations-api/) — The Deliberations API from Pilot5.ai, for deliberations.
+- [Pilot5.ai Hooks API](https://apis.io/apis/pilot5-ai/pilot5-ai-hooks-api/) — The Hooks API from Pilot5.ai, for hooks.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Pilot5 Ai Webhooks](https://apis.io/asyncapis/pilot5-ai/pilot5-ai-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Pilot5.ai Agentic Access](https://apis.io/agentic-access/pilot5-ai/pilot5-ai-agentic-access/)
 
 #### JSON Schema (5)
 
@@ -122,38 +135,44 @@ Published plans, tiers and prices.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://pilot5.ai/)
-- [Documentation](https://pilot5.ai/docs/mcp)
+- [Documentation](https://pilot5.ai/docs/api)
 - [Getting started](https://pilot5.ai/blog/pilot5-for-india-setup)
+- [API reference](https://pilot5.ai/docs/api/openapi.json)
 - [Pricing](https://pilot5.ai/pricing)
+- [Sign up](https://pilot5.ai/sign-up)
+- [Changelog](https://pilot5.ai/changelog)
+- [Blog](https://pilot5.ai/blog)
 - [Security](https://pilot5.ai/security)
+- [Trust centre](https://pilot5.ai/trust)
 - [Terms of service](https://pilot5.ai/terms)
 - [Privacy policy](https://pilot5.ai/privacy)
+- [Status](https://pilot5.ai/status)
 
 ## API Evangelist rating
 
-**Kin Score 51.2** — developing · rubric 0.27.0 · scored 2026-11-21
+**Kin Score 39.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 55.9 |
-| Contract governance | 79.1 |
-| Operational transparency | 10.5 |
+| Discoverability | 75.0 |
+| Contract quality | 28.9 |
+| Contract governance | 35.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 60.0 |
+| Access clarity | 51.1 |
 
-**Agent readiness 22.8** — agent-aware
+**Agent readiness 16.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -168,6 +187,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
 
