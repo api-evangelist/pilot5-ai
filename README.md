@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Pilot5.ai is a deliberative AI platform that provides a panel of five independent AI models to analyze high‑stakes strategic decisions. The models reason, critique each other, and converge on a defensible recommendation, preserving dissent and citations for transparency. This enables organizations to make informed, defensible choices in complex scenarios.
+Pilot5.ai is an AI platform for strategic analysis that leverages a panel of five independent large‑language models. The models examine a user’s question from different angles, challenge each other, and converge on a reasoned, sourced recommendation while preserving dissent and citations. This approach helps enterprises make transparent, defensible decisions in high‑stakes, complex scenarios, providing both the final recommendation and the underlying reasoning for auditability and trust.
 
 **Areas:** Artificial Intelligence · Decision-Making · Platform · Enterprise · Collaboration
 
@@ -72,11 +72,43 @@ Pilot5.ai is a deliberative AI platform that provides a panel of five independen
 
 Everything profiled for Pilot5.ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pilot5-ai/](https://apis.io/providers/pilot5-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (35)
 
 - [Pilot5 MCP API](https://apis.io/apis/pilot5-ai/pilot5-mcp-api/) — API for Pilot5 MCP connector allowing integration with various AI models via REST endpoints.
 - [Pilot5.ai Deliberations API](https://apis.io/apis/pilot5-ai/pilot5-ai-deliberations-api/) — The Deliberations API from Pilot5.ai, for deliberations.
 - [Pilot5.ai Hooks API](https://apis.io/apis/pilot5-ai/pilot5-ai-hooks-api/) — The Hooks API from Pilot5.ai, for hooks.
+- [Pilot5.ai Admin API](https://apis.io/apis/pilot5-ai/pilot5-ai-admin-api/) — The Admin API from Pilot5.ai, for admin.
+- [Pilot5.ai API Keys API](https://apis.io/apis/pilot5-ai/pilot5-ai-api-keys-api/) — The API Keys API from Pilot5.ai, for api keys.
+- [Pilot5.ai Audit API](https://apis.io/apis/pilot5-ai/pilot5-ai-audit-api/) — The Audit API from Pilot5.ai, for audit.
+- [Pilot5.ai Billing API](https://apis.io/apis/pilot5-ai/pilot5-ai-billing-api/) — The Billing API from Pilot5.ai, for billing.
+- [Pilot5.ai Blog API](https://apis.io/apis/pilot5-ai/pilot5-ai-blog-api-api/) — The Blog API API from Pilot5.ai, for blog api.
+- [Pilot5.ai Connectors API](https://apis.io/apis/pilot5-ai/pilot5-ai-connectors-api/) — The Connectors API from Pilot5.ai, for connectors.
+- [Pilot5.ai Conversations API](https://apis.io/apis/pilot5-ai/pilot5-ai-conversations-api/) — The Conversations API from Pilot5.ai, for conversations.
+- [Pilot5.ai Dashboard - API Keys API](https://apis.io/apis/pilot5-ai/pilot5-ai-dashboard-api-keys-api/) — The Dashboard - API Keys API from Pilot5.ai, for dashboard - api keys.
+- [Pilot5.ai Dashboard - Webhooks API](https://apis.io/apis/pilot5-ai/pilot5-ai-dashboard-webhooks-api/) — The Dashboard - Webhooks API from Pilot5.ai, for dashboard - webhooks.
+- [Pilot5.ai Discovery API](https://apis.io/apis/pilot5-ai/pilot5-ai-discovery-api/) — The Discovery API from Pilot5.ai, for discovery.
+- [Pilot5.ai Email API](https://apis.io/apis/pilot5-ai/pilot5-ai-email-api/) — The Email API from Pilot5.ai, for email.
+- [Pilot5.ai Events API](https://apis.io/apis/pilot5-ai/pilot5-ai-events-api/) — The Events API from Pilot5.ai, for events.
+- [Pilot5.ai Guardrails API](https://apis.io/apis/pilot5-ai/pilot5-ai-guardrails-api/) — The Guardrails API from Pilot5.ai, for guardrails.
+- [Pilot5.ai Health API](https://apis.io/apis/pilot5-ai/pilot5-ai-health-api/) — The Health API from Pilot5.ai, for health.
+- [Pilot5.ai Legal API](https://apis.io/apis/pilot5-ai/pilot5-ai-legal-api/) — The Legal API from Pilot5.ai, for legal.
+- [Pilot5.ai Matters API](https://apis.io/apis/pilot5-ai/pilot5-ai-matters-api/) — The Matters API from Pilot5.ai, for matters.
+- [Pilot5.ai MCP Servers API](https://apis.io/apis/pilot5-ai/pilot5-ai-mcp-servers-api/) — The MCP Servers API from Pilot5.ai, for mcp servers.
+- [Pilot5.ai Memories API](https://apis.io/apis/pilot5-ai/pilot5-ai-memories-api/) — The Memories API from Pilot5.ai, for memories.
+- [Pilot5.ai Organizations API](https://apis.io/apis/pilot5-ai/pilot5-ai-organizations-api/) — The Organizations API from Pilot5.ai, for organizations.
+- [Pilot5.ai Partner API](https://apis.io/apis/pilot5-ai/pilot5-ai-partner-api/) — The Partner API from Pilot5.ai, for partner.
+- [Pilot5.ai Programmatic API](https://apis.io/apis/pilot5-ai/pilot5-ai-programmatic-api-api/) — The Programmatic API API from Pilot5.ai, for programmatic api.
+- [Pilot5.ai RAG Test API](https://apis.io/apis/pilot5-ai/pilot5-ai-rag-test-api/) — The RAG Test API from Pilot5.ai, for rag test.
+- [Pilot5.ai Research API](https://apis.io/apis/pilot5-ai/pilot5-ai-research-api/) — The Research API from Pilot5.ai, for research.
+- [Pilot5.ai Slack API](https://apis.io/apis/pilot5-ai/pilot5-ai-slack-api/) — The Slack API from Pilot5.ai, for slack.
+- [Pilot5.ai Source Catalogue API](https://apis.io/apis/pilot5-ai/pilot5-ai-source-catalogue-api/) — The Source Catalogue API from Pilot5.ai, for source catalogue.
+- [Pilot5.ai Stats API](https://apis.io/apis/pilot5-ai/pilot5-ai-stats-api/) — The Stats API from Pilot5.ai, for stats.
+- [Pilot5.ai Uploads API](https://apis.io/apis/pilot5-ai/pilot5-ai-uploads-api/) — The Uploads API from Pilot5.ai, for uploads.
+- [Pilot5.ai Usage API](https://apis.io/apis/pilot5-ai/pilot5-ai-usage-api/) — The Usage API from Pilot5.ai, for usage.
+- [Pilot5.ai Users API](https://apis.io/apis/pilot5-ai/pilot5-ai-users-api/) — The Users API from Pilot5.ai, for users.
+- [Pilot5.ai VIP Codes API](https://apis.io/apis/pilot5-ai/pilot5-ai-vip-codes-api/) — The VIP Codes API from Pilot5.ai, for vip codes.
+- [Pilot5.ai Voice API](https://apis.io/apis/pilot5-ai/pilot5-ai-voice-api/) — The Voice API from Pilot5.ai, for voice.
+- [Pilot5.ai Webhooks API](https://apis.io/apis/pilot5-ai/pilot5-ai-webhooks-api/) — The Webhooks API from Pilot5.ai, for webhooks.
 
 ### Published properties
 
@@ -94,15 +126,21 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Pilot5.ai Agentic Access](https://apis.io/agentic-access/pilot5-ai/pilot5-ai-agentic-access/)
 
-#### JSON Schema (5)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
+- [ContactCreate](https://apis.io/schemas/pilot5-ai/pilot5-ai-contact-create/)
+- [ContactPatch](https://apis.io/schemas/pilot5-ai/pilot5-ai-contact-patch/)
+- [DeliberationCreate](https://apis.io/schemas/pilot5-ai/pilot5-ai-deliberation-create/)
+- [DeliberationDetail](https://apis.io/schemas/pilot5-ai/pilot5-ai-deliberation-detail/)
+- [DiscoveryRequest](https://apis.io/schemas/pilot5-ai/pilot5-ai-discovery-request/)
 - [GetV1ApiDeliberationsIdResponse](https://apis.io/schemas/pilot5-ai/pilot5-ai-get-v1-api-deliberations-id-response/)
 - [GetV1ApiDeliberationsIdResultResponse](https://apis.io/schemas/pilot5-ai/pilot5-ai-get-v1-api-deliberations-id-result-response/)
 - [PostHooksPilot5Request](https://apis.io/schemas/pilot5-ai/pilot5-ai-post-hooks-pilot5-request/)
 - [PostV1ApiDeliberationsRequest](https://apis.io/schemas/pilot5-ai/pilot5-ai-post-v1-api-deliberations-request/)
 - [PostV1ApiDeliberationsResponse](https://apis.io/schemas/pilot5-ai/pilot5-ai-post-v1-api-deliberations-response/)
+- [ProgrammaticDeliberationRequest](https://apis.io/schemas/pilot5-ai/pilot5-ai-programmatic-deliberation-request/)
 
 #### JSON-LD (1)
 
@@ -150,16 +188,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 39.1** — thin · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 31.5** — thin · rubric 0.35.0 · scored 2026-12-12
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
 | Contract quality | 28.9 |
 | Contract governance | 35.6 |
-| Operational transparency | 9.5 |
-| Developer ergonomics | 33.3 |
-| Access clarity | 51.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 32.6 |
+| Access clarity | 25.5 |
 
 **Agent readiness 16.9** — agent-aware
 
@@ -191,8 +229,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
 
-**Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 20.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pilot5-ai/](https://apis.io/providers/pilot5-ai/).
 
